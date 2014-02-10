@@ -1,15 +1,15 @@
 Information on the individual projects:
 
 ### General Information
-**[NPI satellite archive](https://github.com/npolar/RemoteSensing/wiki/NPIsatarchive)**
-**[Image Processing Software](https://github.com/npolar/RemoteSensing/wiki/ImageProcessingSoftware)**
-**[Radarsat Flerbruksavtale] (https://github.com/npolar/RemoteSensing/wiki/RadarsatFlerbruk)**
+**[NPI satellite archive](https://github.com/npolar/RemoteSensing/wiki/NPIsatarchive)**<br/>
+**[Image Processing Software](https://github.com/npolar/RemoteSensing/wiki/ImageProcessingSoftware)**<br/>
+**[Radarsat Flerbruksavtale] (https://github.com/npolar/RemoteSensing/wiki/RadarsatFlerbruk)**<br/>
 
 ### Routine Processing
 **[Processing Routine for Incoming Projects](https://github.com/npolar/RemoteSensing/wiki/RoutineIncoming)**
-**[Antarctic Field Processing] (https://github.com/npolar/RemoteSensing/wiki/RoutineAntarctic)**
+**[Antarctic Field Processing] (https://github.com/npolar/RemoteSensing/wiki/RoutineAntarctic)**<br/>
 
 ### Projects
 
-**[IceChartProcessing met.no-charts](https://github.com/npolar/RemoteSensing/wiki/IceChartProcessing)**
-**[CryoClim] (https://github.com/npolar/RemoteSensing/wiki/CryoClim)**
+**[IceChartProcessing met.no-charts](https://github.com/npolar/RemoteSensing/wiki/IceChartProcessing)**<br/>
+**[CryoClim] (https://github.com/npolar/RemoteSensing/wiki/CryoClim)**<br/>
