@@ -1,12 +1,11 @@
-
-# == Project Info ==
+# ### Project Info ###
 
 
 Webside NP: http://www.cryoclim.net/cryoclim/index.php/Svalbard_glacier_products
 
 
 
-#== File Location ==
+#### File Location ###
 Files processed prior to Sept 2012: Z:\Svalbard\CryoClimValidation\NestBeforeSept2012<br />
 
 Original SAR files: Z:\Svalbard\ERS1_2_ASAR<br />
@@ -21,7 +20,7 @@ Scripts located in C:\Users\max\Documents\Svalbard\CryoClimValidation<br />
 
 Datasets on \\hjalmar\PublicDatasets\Datasets\cryoclim which is accessible through http://public.data.npolar.no/cryoclim/ <br />
 
-# == Chosen Glaciers and Images==
+# ### Chosen Glaciers and Images###
 '''Validation Glaciers:'''<br />
 
 Kongsvegen --> SARSIM images ready<br />
@@ -245,9 +244,9 @@ backup Z:\Svalbard\CryoClimValidation\NorthwestSpitsbergen
 2012	none
 </pre>
 
-#== Processing line for the SAR images ==
+#### Processing line for the SAR images ###
 
-##=== Import to DIM ===
+#####= Import to DIM ###=
 
 use this bat file to import:
 
@@ -302,7 +301,7 @@ the XML file is:
 
 Important: Earlier versions have <parameters class="com.bc.ceres.binding.dom.Xpp3DomElement"> instead!!
 
-##=== Apply Orbit File ===
+#####= Apply Orbit File ###=
 not possible for all files: <br />
 ERS1 orbits are available until 1996<br />
 ERS2 orbits are available until 2003<br />
@@ -371,13 +370,13 @@ XML File
    </applicationData>
  </graph>
 
-=== Calibration, Speckle, Terrain Correction, Linear to dB ===
+###= Calibration, Speckle, Terrain Correction, Linear to dB ###=
 
 The version  [[in this link]] is faster than SARSIM_TC  but fails at present for some images. SARSIM and TC gives almost identical results, so one option to process failed images separately. Following the other option: For consistency processing all with SARSIM.
 
 Issue: Some images are so offset apparently (orbit parameters) that the correlation does not catch in TC
 
-=== Calibration, Speckle, SARSIMTerrain Correction, Linear to dB ===
+###= Calibration, Speckle, SARSIMTerrain Correction, Linear to dB ###=
 
 * Polarisations need to be processed separately. Must be repeated for Sigma0_HH for files where Sigma0_VV does not exist, change in XML file.
 * ca 18 minutes per scene
@@ -562,14 +561,14 @@ And the XML-file, '''the DEM file must be changed for other regions!'''
  </graph>
 
 
-== Creating Masks for Glacier Processing ==
+### Creating Masks for Glacier Processing ###
 
 * Add GLIMS layer in ArcGis; saved separate now as C:\Users\max\Documents\Svalbard\CryoClimValidation\GlacierMasks_2000s.lyr
 * Select glacier and choose right-click>export
 * Use Buffer(Analysis) Tool to decrease polygon. Necessary to avoid effects at edges.
 
 
-== Analysis of GBA Validation ==
+### Analysis of GBA Validation ###
 
 K-means (and GST) processing is stored in C:\Users\max\Documents\Svalbard\CryoClimValidation\FinalProducts -- Files can be nicely imported to Igor Pro
 
@@ -597,7 +596,7 @@ Totals (first column of image, contains outside area, second total of glacier):
  Veteranbreen	753452   232953
  Waldemarbreen	7125     2520
 
-== GST workflow ==
+### GST workflow ###
 
 * buffer glacier mask at edges (manually before script or within)
 * rasterize glacier mask, size bounding box
@@ -609,7 +608,7 @@ Totals (first column of image, contains outside area, second total of glacier):
 
 
 
-== Matlab flow path ==
+### Matlab flow path ###
 
 Cryoclim flow in Matlab
 
@@ -617,7 +616,7 @@ Date: 2012-05-07
 
 
 
-===Flow consists of two bulks:===
+###=Flow consists of two bulks:###=
 
 1) read/process/save. This reads all data in folder and subfolders. Therefore keep all the *.dim files for a particular glacier in one folder. It will then create one output file for each glacier and parameter (i.e. glacier surface type and glacier balance area (raster)) containing all data for that glacier.
 
@@ -625,7 +624,7 @@ Date: 2012-05-07
 
 
 
-===Bulk 1:===
+###=Bulk 1:###=
 
 Executed using function BeamDimap.m
 
@@ -676,7 +675,7 @@ using Beam2mat.m.
 
 Note: All the scenes get stored in a 3D matrix where the 3rd dimension is time (first and second is easting and northing). The time for each layer in the 3D matrix is stored in the time variable.
 
-===Bulk 2:===
+###=Bulk 2:###=
 
 The output files from Bulk 1 are read into Beam2netCDF_v2.m. Set which glacier to process. For example:
 
@@ -704,7 +703,7 @@ You can validate the *.nc files using for example 'Panoply'. Note you really nee
 
 [Max: The original script did creat metadat before sorting the dates, so wrong start date in metadata -- fixed. I added code making a textfile with numbers of pixels per class. THe shapefile masks seems to give slightly different area size for glacier area in different years]
 
-== Export netCDF to thredds ==
+### Export netCDF to thredds ###
 
 Files on thredds are found here:
 
@@ -714,13 +713,13 @@ See here for information about thredds on Bjarne:
 
 http://wiki.npolar.no/wiki/index.php/Software_on_bjarne#Thredds_-_Cryoclim
 
-== metadata (DIF) for the netCDF files ==
+### metadata (DIF) for the netCDF files ###
 
 Are made using the matlab work flow.
 
 Not system setup to export to met.no's metamod. Now sent by mail to Øystein G and met.no
 
-== Move *.nc files to Bjarne ==
+### Move *.nc files to Bjarne ###
 from Ola Brandt:
  I have chosen to move the *.nc files to Bjarne using 'WinSCP'. log into bjarne.npolar.no use appropriate user and password.
  
