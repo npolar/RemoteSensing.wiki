@@ -1,4 +1,4 @@
-Example Description sent to Ermias Dec 2013:<br />
+### Example Description sent to Ermias Dec 2013:<br />
 1)	Go to ftp.ksat.no  – you recognize the scenes since they will have “U23” “U20” “U7” and “U20” in the filename.<br />
 2)	If the above does not work, alternatively use customer browser as described here: http://wiki.npolar.no/wiki/index.php/Jordobservasjon#Old_method<br />
 3)	Download the images above for 14th and 15th <br />
@@ -9,7 +9,7 @@ Example Description sent to Ermias Dec 2013:<br />
 8)	Plan A: Jon Hugo Strømseng needs to receive the USB or hard disc with the images on Monday Dec 16th; he takes this to Cape Town and gives it to Svein Henriksen, who will meet Harvey at Troll<br />
 9)	Plan B: in case Svein already left before Jon Hugo meets him in Cape Town, put the images on ftp and Harvey can download them. <br />
 
-= Antarctic Field Processing Harvey -- OLD METHOD = 
+### = Antarctic Field Processing Harvey -- OLD METHOD 
 
 1) Download image from KSAT as in 4.1. and/or 4.2. above <br/>
 
