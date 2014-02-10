@@ -1,12 +1,12 @@
-=== [[Working Log]] ===
-== Project Info ==
+
+# == Project Info ==
 
 
 Webside NP: http://www.cryoclim.net/cryoclim/index.php/Svalbard_glacier_products
 
 
 
-== File Location ==
+#== File Location ==
 Files processed prior to Sept 2012: Z:\Svalbard\CryoClimValidation\NestBeforeSept2012<br />
 
 Original SAR files: Z:\Svalbard\ERS1_2_ASAR<br />
@@ -21,7 +21,7 @@ Scripts located in C:\Users\max\Documents\Svalbard\CryoClimValidation<br />
 
 Datasets on \\hjalmar\PublicDatasets\Datasets\cryoclim which is accessible through http://public.data.npolar.no/cryoclim/ <br />
 
-== Chosen Glaciers and Images==
+# == Chosen Glaciers and Images==
 '''Validation Glaciers:'''<br />
 
 Kongsvegen --> SARSIM images ready<br />
@@ -245,9 +245,9 @@ backup Z:\Svalbard\CryoClimValidation\NorthwestSpitsbergen
 2012	none
 </pre>
 
-== Processing line for the SAR images ==
+#== Processing line for the SAR images ==
 
-=== Import to DIM ===
+##=== Import to DIM ===
 
 use this bat file to import:
 
@@ -302,7 +302,7 @@ the XML file is:
 
 Important: Earlier versions have <parameters class="com.bc.ceres.binding.dom.Xpp3DomElement"> instead!!
 
-=== Apply Orbit File ===
+##=== Apply Orbit File ===
 not possible for all files: <br />
 ERS1 orbits are available until 1996<br />
 ERS2 orbits are available until 2003<br />
