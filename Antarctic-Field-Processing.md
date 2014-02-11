@@ -9,7 +9,7 @@
 8)	Plan A: Jon Hugo Strømseng needs to receive the USB or hard disc with the images on Monday Dec 16th; he takes this to Cape Town and gives it to Svein Henriksen, who will meet Harvey at Troll<br />
 9)	Plan B: in case Svein already left before Jon Hugo meets him in Cape Town, put the images on ftp and Harvey can download them. <br />
 
-### = Antarctic Field Processing Harvey -- OLD METHOD 
+### Antarctic Field Processing -- Old method
 
 1) Download image from KSAT as in 4.1. and/or 4.2. above <br/>
 
