@@ -7,7 +7,7 @@ Information on the individual projects at [https://github.com/npolar/RemoteSensi
 
 ### Routine Processing
 **[Processing Routine for Incoming Projects](https://github.com/npolar/RemoteSensing/wiki/Processing-Routines)**<br/>
-**[Antarctic Field Processing] (https://github.com/npolar/RemoteSensing/wiki/RoutineAntarctic)**<br/>
+**[Antarctic Field Processing] (https://github.com/npolar/RemoteSensing/wiki/Antarctic-Field-Processing)**<br/>
 **[Lance Field Processing] (https://github.com/npolar/RemoteSensing/wiki/Lance-Field-Processing)**<br/>
 
 ### Projects
