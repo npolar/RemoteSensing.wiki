@@ -7,7 +7,7 @@
    * a calibrated (dB) map projected GeoTIFF (around 550MByte)
    * a map projected JPEG (around 9MByte)
    * a small JPEG (50kB) ???use larger file size???
-   * examples for the recent days at \\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
+   * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
 2. Send all "small JPEG" to Lance
 3. From this selection, Lance requests higher resolution scenes, which then are send. 
    * Suggestion: 25% reduction in jpeg to stay at 0.5MByte or 50% to stay at 2MB
