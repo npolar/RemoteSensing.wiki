@@ -8,7 +8,7 @@
    * a map projected JPEG (around 9MByte)
    * a small JPEG (50kB) ???use larger file size???
 2. Send all "small JPEG" to Lance
-3. Lance requests higher resolution scenes, which then are send. 
+3. From this selection, Lance requests higher resolution scenes, which then are send. 
    * Suggestion: 25% reduction in jpeg to stay at 0.5MByte or 50% to stay at 2MB
 
-Scene transfer: Move images to ADD_FOLDER_NAME from where they auomatically are transferred.
+Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they auomatically are transferred.
