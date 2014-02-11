@@ -6,7 +6,7 @@ Information on the individual projects at [https://github.com/npolar/RemoteSensi
 **[Radarsat Flerbruksavtale[Internal]] (http://wiki.npolar.no/wiki/index.php/Data_from_Radarsat-2_flerbruksavtale)**<br/>
 
 ### Routine Processing
-**[Processing Routine for Incoming Projects](https://github.com/npolar/RemoteSensing/wiki/RoutineIncoming)**<br/>
+**[Processing Routine for Incoming Projects](https://github.com/npolar/RemoteSensing/wiki/Processing-Routines)**<br/>
 **[Antarctic Field Processing] (https://github.com/npolar/RemoteSensing/wiki/RoutineAntarctic)**<br/>
 
 ### Projects
