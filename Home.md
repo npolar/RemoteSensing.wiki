@@ -2,7 +2,7 @@ Information on the individual projects at [https://github.com/npolar/RemoteSensi
 
 ### General Information
 **[NPI satellite archive [Internal]](http://wiki.npolar.no/wiki/index.php/Information_about_the_NPI_satellite_archive)**<br/>
-**[Image Processing Software](https://github.com/npolar/RemoteSensing/wiki/ImageProcessingSoftware)**<br/>
+**[Image Processing Software](https://github.com/npolar/RemoteSensing/wiki/Image-Processing-Software)**<br/>
 **[Radarsat Flerbruksavtale[Internal]] (http://wiki.npolar.no/wiki/index.php/Data_from_Radarsat-2_flerbruksavtale)**<br/>
 
 ### Routine Processing
