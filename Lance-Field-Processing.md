@@ -6,10 +6,10 @@
    This creates the following output:
    * a calibrated (dB) map projected GeoTIFF (around 550MByte)
    * a map projected JPEG (around 9MByte)
+   * a 50% reduced jpeg (around 2MByte)
    * a small JPEG (100kB) 
    * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
-2. Send all "small JPEG" falling in 79.5°N to 84°N, and 5°E to 30°E to Lance
-3. From this selection, Lance requests (email to Max) higher resolution scenes, which then are send. 50% to stay at 2MB
- 
+2. Send all all 50%-reduced-JPEG falling in 79.5°N to 84°N, and 5°E to 30°E to Lance -- 2-4 scenes per day = maximum 10Mbyte per day.
+3. Other requests send by mail to Max.
 
 Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
