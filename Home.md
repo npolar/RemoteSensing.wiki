@@ -12,5 +12,14 @@ Information on the individual projects at [https://github.com/npolar/RemoteSensi
 
 ### Projects
 
-**[IceChartProcessing met.no-charts](https://github.com/npolar/RemoteSensing/wiki/IceChartProcessing)**<br/>
+Sea Ice:
+**[Ice Chart Processing (met.no-charts)](https://github.com/npolar/RemoteSensing/wiki/IceChartProcessing)**<br/>
+**[Sea Ice Frequency](https://github.com/npolar/RemoteSensing/wiki/Sea-Ice-Frequency)**<br />
+**[Shine](https://github.com/npolar/RemoteSensing/wiki/Shine)**<br />
+
+Land Ice:
+**[Dronning Maud Land](https://github.com/npolar/RemoteSensing/wiki/Dronning-Maud-Land)**<br />
+**[Lake Ice Svalbard] (https://github.com/npolar/RemoteSensing/wiki/Lake-Ice-Svalbard)**<br />
+**  **<br />
+
 **[CryoClim] (https://github.com/npolar/RemoteSensing/wiki/CryoClim)**<br/>
