@@ -19,7 +19,7 @@
 
 4) Create small jpg by running (in QGIS or command line): <br/>
 
-`gdal_translate -outsize 6% 6% -of JPEG Z:/Radarsat/2013/RS2_20131101_033629_0003_U76_HH_SGF_291590_2002_9072098_Cal_Spk_TC_EPSG3031_HH.jpg \ <br/> C:/Users/max/Desktop/RS2_20131101_033629_EPSG3031_HH_small.jpg`<br/>
+`gdal_translate -outsize 6% 6% -of JPEG Z:/Radarsat/2013/RS2_20131101_033629_0003_U76_HH_SGF_291590_2002_9072098_Cal_Spk_TC_EPSG3031_HH.jpg \ ` <br/> ` C:/Users/max/Desktop/RS2_20131101_033629_EPSG3031_HH_small.jpg`<br/>
 
 5) Adjust outsize value if resulting jpeg is bigger than 200kB<br/>
 
