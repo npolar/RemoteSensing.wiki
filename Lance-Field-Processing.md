@@ -9,8 +9,9 @@
    * a 40% reduced jpeg (around 2MByte)
    * a 09% reduced jpeg (<100kByte)
    * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
-2. Send all all 40%-reduced-JPEG falling in 79.5°N to 84°N, and 5°E to 30°E to Lance -- 2-4 scenes per day = maximum 10Mbyte per day.
-3. Other requests send by mail to Max.
+2. Send all all 40%-reduced-JPEG falling in 79.5°N to 84°N, and 5°E to 30°E to Lance -- 2-4 scenes per day = maximum 10Mbyte per day. This is all from \\henry\Forvalt\Miljødata\Max\KSAT_bestillinger\LanceToktFeb2014\RADARSAT-2 N-ICE test cruise.kml
+3. Alternatively if transfer to slow: higher res around Lance and lower res remaining area,
+4. Other requests send by mail to Max.
 
 Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
 
