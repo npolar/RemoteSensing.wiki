@@ -17,5 +17,5 @@ Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automati
 ### Ordering high-res scene
 1. Gunnar will inform Max once position is clear (expected position three days ahead in case large drift)
 2. Earliest image can be ordered three days ahead plus some time for KSAT to receive order
-3. Max orders two **Fine Quad Pole SLC between U1 (30 degree) and U15 (40 degree)** from the UiT quota at earliest possible date.
+3. Max orders two **Fine Quad-Pol SLC between U1 (30 degree) and U15 (40 degree)** from the UiT quota at earliest possible date.
 
