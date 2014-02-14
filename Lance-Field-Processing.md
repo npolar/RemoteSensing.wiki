@@ -1,4 +1,4 @@
-###Suggestion for Image Delivery to Lance during cruise (19-28Feb 2014:
+###Suggestion for Image Delivery to Lance during cruise (19-28Feb 2014)
 
 **Price per MB = 100NOK via Iridium!**
 
