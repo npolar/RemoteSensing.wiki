@@ -3,6 +3,7 @@
 **Price per MB = 100NOK via Iridium!**
 
 The following steps every morning except weekends:
+
 1. Run [ExtractBarents.py](https://github.com/npolar/RemoteSensing/blob/master/RoutineProcessing/ExtractBarents.py) on incoming scenes.
    This creates the following output:
    * a calibrated (dB) map projected GeoTIFF (around 550MByte)
