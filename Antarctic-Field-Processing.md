@@ -23,7 +23,7 @@
 
 5) Adjust outsize value if resulting jpeg is bigger than 200kB<br/>
 
-6) Send to harvey@uuplus.net and goodwin@npolar.no<br/>
+6) Send to Harvey via Iridium and to npolar adress<br/>
 
 7) Someone/Svein(?) at logistics should receive the original GeoTIFF, JPEG and Raw files, they are located at \\berner\satellittdata\Radarsat\2013<br/>
 
