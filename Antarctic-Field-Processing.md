@@ -4,7 +4,7 @@
 3)	Download the images above for 14th and 15th <br />
 4)	Process them using this updated script: https://github.com/npolar/RemoteSensing/blob/master/ExtractRadarsat_DML.py<br />
 5)	Move all files (processed and original-zip) to \\berner\satellittdata\Radarsat\2013<br />
-6)	Email only the small(!) jpegs (“RS2*_SMALL.jpg) to goodwin@npolar.no<br />
+6)	Email only the small(!) jpegs (“RS2*_SMALL.jpg) to Harvey Goodwin<br />
 7)	Put all Dec 14-15 images (original zip plus GeoTIFF and JPEG and aux/wld…. ) on a USB-stick (10GByte should be enough) or harddisk – IT can give you one.<br />
 8)	Plan A: Jon Hugo Strømseng needs to receive the USB or hard disc with the images on Monday Dec 16th; he takes this to Cape Town and gives it to Svein Henriksen, who will meet Harvey at Troll<br />
 9)	Plan B: in case Svein already left before Jon Hugo meets him in Cape Town, put the images on ftp and Harvey can download them. <br />
