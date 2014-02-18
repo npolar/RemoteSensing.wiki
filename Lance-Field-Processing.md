@@ -12,7 +12,7 @@ The following steps every morning except weekends:
    * a 30% reduced jpeg (around 1MByte)
    * a 10% reduced jpeg (<100kByte)
    * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
-2. Send all  40%-reduced-JPEG falling in 82N, 18E and all remaining with 10%-quicklooks. This is all from **RADARSAT-2 N-ICE test cruise.kml**  (stored at \\\berner\satellittdata\DataOrders\LanceToktFeb2014 )
+2. Send all  40%-reduced-JPEG falling in 82N, 18E (Lance location) and all remaining with 10%-quicklooks. This is all from **RADARSAT-2 N-ICE test cruise.kml**  (stored at \\\berner\satellittdata\DataOrders\LanceToktFeb2014 )
 3. Other requests send by mail to Max.
 
 Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
