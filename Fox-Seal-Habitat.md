@@ -1,4 +1,4 @@
-Based on processing routine found [her](http://wiki.npolar.no/wiki/index.php/Ice_Chart_Processing)
+Based on processing routine found **[here](http://wiki.npolar.no/wiki/index.php/Ice_Chart_Processing)**
 
 * Time period: 1997/98 - 2012/13
 * Location: Isfjorden / Kongsfjorden
