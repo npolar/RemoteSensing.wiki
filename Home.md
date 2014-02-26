@@ -16,6 +16,7 @@ Information on the individual projects at [https://github.com/npolar/RemoteSensi
 **[Ice Chart Processing (met.no-charts)](https://github.com/npolar/RemoteSensing/wiki/IceChartProcessing)**<br/>
 **[Sea Ice Frequency](https://github.com/npolar/RemoteSensing/wiki/Sea-Ice-Frequency)**<br />
 **[Shine](https://github.com/npolar/RemoteSensing/wiki/Shine)**<br />
+**[Fox /Seal Habitat](https://github.com/npolar/RemoteSensing/wiki/Fox-Seal-Habitat)**<br />
 
 **Land Ice:**<br />
 **[Dronning Maud Land](https://github.com/npolar/RemoteSensing/wiki/Dronning-Maud-Land)**<br />
