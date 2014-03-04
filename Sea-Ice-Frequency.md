@@ -24,5 +24,5 @@ The output is also available as EPSG:3575
 
 
 
-![Map Projected NSIDC chart](http://4.bp.blogspot.com/-Al054YoDDtY/UxREKgHFnuI/AAAAAAAAPtc/J57iWeT-gKk/s800/nsidc_coord.jpg)
-![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s800/nsidc_coord_3575.jpg)
+![Map Projected NSIDC chart](http://4.bp.blogspot.com/-Al054YoDDtY/UxREKgHFnuI/AAAAAAAAPtc/J57iWeT-gKk/s400/nsidc_coord.jpg)
+![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s400/nsidc_coord_3575.jpg)
