@@ -37,3 +37,10 @@ This function creates a minimum and maximum map, and as "side-effect" a map show
 ![MaxMinExtent](http://3.bp.blogspot.com/-qK9tYXeQalk/UxWF1IheGoI/AAAAAAAAPt4/ey1mvEth9cI/s800/MinMaxNSIDC.jpg)
     
 
+### def EPSG3411_2_EPSG3575(infile)
+
+a function reprojecting from EPSG:3411 to EPSG:3575
+
+### def ReprojectShapefile(infile, inproj = "EPSG:3411", outproj = "EPSG:3575")
+
+a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
