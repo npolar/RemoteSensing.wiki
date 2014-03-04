@@ -16,12 +16,12 @@ The GeoTiff files are map projected to EPSG:3411, being the NSIDC-specific proje
 
 This function creates the ice persistence charts from the [sea ice concentration charts](http://nsidc.org/data/docs/daac/nsidc0051_gsfc_seaice.gd.html). The function loops through each concentration map, if the value is larger than 38 = 15.2%, the value of "100.0 / NumberOfDays" is added --> if there is ice every single day, that pixel will be "100"
 
-`       outarray = numpy.where( (iceraster >=  38), (outarray + ( 100.0 / NumberOfDays ) ) , outarray)
-        outarray = numpy.where( (iceraster ==   251), 251 , outarray)
-        outarray = numpy.where( (iceraster ==   252), 252 , outarray)
-        outarray = numpy.where( (iceraster ==   253), 253 , outarray)
-        outarray = numpy.where( (iceraster ==   254), 254 , outarray)
-        outarray = numpy.where( (iceraster ==   255), 255 , outarray)`
+`       outarray = numpy.where( (iceraster >=  38), (outarray + ( 100.0 / NumberOfDays ) ) , outarray)<br/>
+        outarray = numpy.where( (iceraster ==   251), 251 , outarray)<br/>
+        outarray = numpy.where( (iceraster ==   252), 252 , outarray)<br/>
+        outarray = numpy.where( (iceraster ==   253), 253 , outarray)<br/>
+        outarray = numpy.where( (iceraster ==   254), 254 , outarray)<br/>
+        outarray = numpy.where( (iceraster ==   255), 255 , outarray)<br/>`
 
 The output is also available as EPSG:3575
 
