@@ -4,6 +4,9 @@
 
 This function takes the NSIDC charts, being a flat binary string, and converts them to GeoTiff. Some details here: [Reading NSIDC Files](http://geoinformaticstutorial.blogspot.no/2014/02/reading-binary-data-nsidc-sea-ice.html)
 
+Info on the ice concentration charts: http://nsidc.org/data/docs/daac/nsidc0051_gsfc_seaice.gd.html 
+Info on the map projection: http://nsidc.org/data/polar_stereo/ps_grids.html
+
 The GeoTiff files are map projected to EPSG:3411, being the NSIDC-specific projection. There also exists a GeoTiff reprojected to EPSG:3575 which is the NP-standard for Barents/Fram-Strait. Details on how to map project are found here: [Map Projection NSIDC charts](http://geoinformaticstutorial.blogspot.no/2014/03/geocoding-nsidc-sea-ice-concentration.html)
 ![Map Projected NSIDC chart](http://4.bp.blogspot.com/-Al054YoDDtY/UxREKgHFnuI/AAAAAAAAPtc/J57iWeT-gKk/s400/nsidc_coord.jpg)
 ![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s400/nsidc_coord_3575.jpg)
