@@ -6,8 +6,7 @@ This function takes the NSIDC charts, being a flat binary string, and converts t
 
 The GeoTiff files are map projected to EPSG:3411, being the NSIDC-specific projection. There also exists a GeoTiff reprojected to EPSG:3575 which is the NP-standard for Barents/Fram-Strait. Details on how to map project are found here: [Map Projection NSIDC charts](http://geoinformaticstutorial.blogspot.no/2014/03/geocoding-nsidc-sea-ice-concentration.html)
 
-![Map Projected NSIDC chart](http://4.bp.blogspot.com/-Al054YoDDtY/UxREKgHFnuI/AAAAAAAAPtc/J57iWeT-gKk/s1600/nsidc_coord.jpg)
-![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s1600/nsidc_coord_3575.jpg)
+
 
 ### def CreateIcePercistanceMap(inpath, outfilepath)
 
@@ -23,6 +22,7 @@ This function creates the [ice persistence charts](http://nsidc.org/data/docs/da
 
 The output is also available as EPSG:3575
 
-First draft of script: 
-* How to read the NSIDC charts into Geotiff: 
-* How to apply map projection to NSIDC charts: 
+
+
+![Map Projected NSIDC chart](http://4.bp.blogspot.com/-Al054YoDDtY/UxREKgHFnuI/AAAAAAAAPtc/J57iWeT-gKk/s800/nsidc_coord.jpg)
+![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s800/nsidc_coord_3575.jpg)
