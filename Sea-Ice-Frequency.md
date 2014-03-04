@@ -16,15 +16,10 @@ This function creates the [ice persistence charts](http://nsidc.org/data/docs/da
 `       #Array calculation with numpy -- much faster
 
         outarray = numpy.where( (iceraster >=  38), (outarray + ( 100.0 / NumberOfDays ) ) , outarray)
-
         outarray = numpy.where( (iceraster ==   251), 251 , outarray)
-
         outarray = numpy.where( (iceraster ==   252), 252 , outarray)
-
         outarray = numpy.where( (iceraster ==   253), 253 , outarray)
-
         outarray = numpy.where( (iceraster ==   254), 254 , outarray)
-
         outarray = numpy.where( (iceraster ==   255), 255 , outarray)`
 
 The output is also available as EPSG:3575
