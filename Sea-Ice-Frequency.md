@@ -27,12 +27,12 @@ The output is also available as EPSG:3575
 ### def CreateMaxMinIce(inpath, outfilepath):
 
 This function creates a minimum and maximum map, and as "side-effect" a map showing number of days with ice. The output is available as GeoTIFF and as shapefile, both in EPSG:3411 and EPSG:3575. 
-         maximum = at least one day ice at this pixel
-         minimum = every day ice at this pixel
-         In addition a file simply giving the number of days with ice
+
+     * maximum = at least one day ice at this pixel
+     * minimum = every day ice at this pixel
+     * In addition a file simply giving the number of days with ice
          
-         The poly shapefile has all features as polygon, the line shapefile
-         only the max or min ice edge
+     * The poly shapefile has all features as polygon, the line shapefile only the max or min ice edge
 
 ![MaxMinExtent](http://3.bp.blogspot.com/-qK9tYXeQalk/UxWF1IheGoI/AAAAAAAAPt4/ey1mvEth9cI/s800/MinMaxNSIDC.jpg)
     
