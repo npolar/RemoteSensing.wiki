@@ -55,3 +55,6 @@ a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
 Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?<br/>
 Smooth ice edge shape files to not show single pixels?
 Wrong areas -- remove polygons with size lesser then x ?
+
+###comments
+add area for shapes http://gis.stackexchange.com/questions/83869/is-there-any-way-to-add-an-area-column-to-new-shapefile-created-from-raster-with
