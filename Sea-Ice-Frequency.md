@@ -2,7 +2,7 @@
 
 
 ### Core of Program
-Input is startyear and stopyear and month. A filelist of all files for the given month in all the given year is created, and then the the following functions follow (see [code](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
+Create filelist including all files for the given month between startyear and stopyear inclusive, then the the following functions follow (see [code](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
  for details):
 
 ### def Bin2GeoTiff(infile,outfilepath )
