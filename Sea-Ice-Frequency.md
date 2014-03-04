@@ -45,3 +45,6 @@ a function reprojecting from EPSG:3411 to EPSG:3575
 ### def ReprojectShapefile(infile, inproj = "EPSG:3411", outproj = "EPSG:3575")
 
 a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
+
+### Questions:
+Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?
