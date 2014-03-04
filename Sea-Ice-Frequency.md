@@ -1,4 +1,4 @@
-###Explanation of the script, which is found [here](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
+Explanation of the script, which is found [here](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
 
 ### def Bin2GeoTiff(infile,outfilepath )
 
