@@ -49,3 +49,4 @@ a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
 ### Questions:
 Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?<br/>
 Smooth ice edge shape files to not show single pixels?
+Wrong areas -- remove polygons with size lesser then x ?
