@@ -1,6 +1,6 @@
 ###Explanation of the script, which is found [here](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
 
-#### def Bin2GeoTiff(infile,outfilepath )
+### def Bin2GeoTiff(infile,outfilepath )
 
 This function takes the NSIDC charts, being a flat binary string, and converts them to GeoTiff. Some details here: [Reading NSIDC Files](http://geoinformaticstutorial.blogspot.no/2014/02/reading-binary-data-nsidc-sea-ice.html)
 
@@ -9,7 +9,7 @@ The GeoTiff files are map projected to EPSG:3411, being the NSIDC-specific proje
 ![Projected to EPSG3575](http://1.bp.blogspot.com/-ZdfLCoZEk2w/UxREtbSHBXI/AAAAAAAAPtg/L43VkxeYshQ/s400/nsidc_coord_3575.jpg)
 
 
-#### def CreateIcePercistanceMap(inpath, outfilepath)
+### def CreateIcePercistanceMap(inpath, outfilepath)
 
 This function creates the [ice persistence charts](http://nsidc.org/data/docs/daac/nsidc0051_gsfc_seaice.gd.html). The function loops through each concentration map, if the value is larger than 38 = 15.2%, the value of "100.0 / NumberOfDays" is added --> if there is ice every single day, that pixel will be "100"
 
@@ -24,7 +24,7 @@ This function creates the [ice persistence charts](http://nsidc.org/data/docs/da
 
 The output is also available as EPSG:3575
 
-#### def CreateMaxMinIce(inpath, outfilepath):
+### def CreateMaxMinIce(inpath, outfilepath):
 
 This function creates a minimum and maximum map, and as "side-effect" a map showing number of days with ice. The output is available as GeoTIFF and as shapefile, both in EPSG:3411 and EPSG:3575. 
 
