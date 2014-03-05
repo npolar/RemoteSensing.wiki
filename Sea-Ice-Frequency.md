@@ -53,8 +53,9 @@ a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
 
 ### Questions:
 Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?<br/>
-Smooth ice edge shape files to not show single pixels?
-Wrong areas -- remove polygons with size lesser then x ?
+Smooth ice edge shape files to not show single pixels?<br/>
+Wrong areas -- remove polygons where DN = 1 and size lesser then x <br/>
 
 ###comments
-add area for shapes http://gis.stackexchange.com/questions/83869/is-there-any-way-to-add-an-area-column-to-new-shapefile-created-from-raster-with
+add area for shapes http://gis.stackexchange.com/questions/83869/is-there-any-way-to-add-an-area-column-to-new-shapefile-created-from-raster-with<br/>
+smooth http://stackoverflow.com/questions/1849928/how-to-intelligently-degrade-or-smooth-gis-data-simplifying-polygons<br/>
