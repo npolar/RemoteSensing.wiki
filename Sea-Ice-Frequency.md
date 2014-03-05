@@ -39,6 +39,7 @@ This function creates a minimum and maximum map, and as "side-effect" a map show
      * In addition a file simply giving the number of days with ice
          
      * The poly shapefile has all features as polygon, the line shapefile only the max or min ice edge
+     * The shapefiles select only the largest polygon such that noise along coast-lines is reduced and only the main ice edge shown. Check size value, may need to be adjusted for low ice years when largest polygon very small(?).
 
 ![MaxMinExtent](http://3.bp.blogspot.com/-qK9tYXeQalk/UxWF1IheGoI/AAAAAAAAPt4/ey1mvEth9cI/s800/MinMaxNSIDC.jpg)
     
