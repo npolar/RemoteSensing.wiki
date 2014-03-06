@@ -43,7 +43,7 @@ This function creates a minimum and maximum map, and as "side-effect" a map show
 
 ![MaxMinExtent](http://3.bp.blogspot.com/-qK9tYXeQalk/UxWF1IheGoI/AAAAAAAAPt4/ey1mvEth9cI/s800/MinMaxNSIDC.jpg)
     
-
+![image](https://f.cloud.github.com/assets/2892175/2342727/daa25504-a4fe-11e3-8979-17c62c51d3a9.png)
 ### def EPSG3411_2_EPSG3575(infile)
 
 a function reprojecting from EPSG:3411 to EPSG:3575
@@ -60,3 +60,5 @@ Wrong areas -- remove polygons where DN = 1 and size lesser then x <br/>
 ###comments
 add area for shapes http://gis.stackexchange.com/questions/83869/is-there-any-way-to-add-an-area-column-to-new-shapefile-created-from-raster-with<br/>
 smooth http://stackoverflow.com/questions/1849928/how-to-intelligently-degrade-or-smooth-gis-data-simplifying-polygons<br/>
+
+
