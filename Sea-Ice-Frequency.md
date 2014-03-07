@@ -43,7 +43,7 @@ This function creates a minimum and maximum map, and as "side-effect" a map show
        only the main ice edge shown. Check size value, may need to be adjusted for low ice years when 
        largest polygon very small(?).
 
-![MaxMinExtent](http://3.bp.blogspot.com/-qK9tYXeQalk/UxWF1IheGoI/AAAAAAAAPt4/ey1mvEth9cI/s800/MinMaxNSIDC.jpg)
+![image](https://f.cloud.github.com/assets/2892175/2343571/b523fe7e-a510-11e3-8e1e-7ffd16c2dee6.png)
     
 ![image](https://f.cloud.github.com/assets/2892175/2354831/456ea810-a5cc-11e3-9148-fa8714bcd96b.png)
 ### def EPSG3411_2_EPSG3575(infile)
