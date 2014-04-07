@@ -64,4 +64,5 @@ add area for shapes http://gis.stackexchange.com/questions/83869/is-there-any-wa
 smooth http://stackoverflow.com/questions/1849928/how-to-intelligently-degrade-or-smooth-gis-data-simplifying-polygons<br/>
 
 -- thoughts on removing noise: Apply gdal sieve and then(!) burn in landmask since sieve changes coastline
+-- for maximum chart -- reraster polygon
 
