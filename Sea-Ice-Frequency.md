@@ -54,6 +54,28 @@ a function reprojecting from EPSG:3411 to EPSG:3575
 
 a function reprojecting shapefiles from EPSG:3411 to EPSG:3575
 
+### Removing noise and erroneous areas
+
+THe figure above shows some singular pixels around the fast ice in the minimum map. This is takenm away by the gdal Sieve filter:
+
+`gdal.SieveFilter( srcband, maskband, dstband,threshold = 3, connectedness = 4  )`
+
+More difficult is the misclassification along the coast lines of Norway and Iceland and others. The suggested solution uses a mask, but examines if ice was extended periods within the mask to account for real ice, especially at the edge of the mask:
+
+Step 1: This masks indicates the problematic areas -- it is buffered along the "problem coasts":
+href="http://4.bp.blogspot.com/-mlQU0Y4awCk/U0PaHuUsjSI/AAAAAAAAPwI/2VeBmqyidwI/s1600/errormask.jpg
+
+Step 2: Pixels within this mask, i.e. along the problematic coasts, are only removed when less ice cover is less than 10% of the total days (10 yer period = 300 total days, 20 year period = 900 total days).
+
+Step 3: A sieve filter filtering within this mask singular pixels. For March 1980-2010 the yellow area is removed in this process: http://1.bp.blogspot.com/-uW67Z0l0x3k/U0PZCe1kK3I/AAAAAAAAPv4/_6ctYInvqZI/s1600/icemax1980-2010.jpg
+
+For March 1990-2010 the pink area is thus removed: http://3.bp.blogspot.com/-N937dB-nqP0/U0PZCbsEUqI/AAAAAAAAPv8/XSUWsEvfnDs/s1600/icemax1990-2010.jpg
+
+
+
+
+
+http://1.bp.blogspot.com/-uW67Z0l0x3k/U0PZCe1kK3I/AAAAAAAAPv4/_6ctYInvqZI/s1600/icemax1980-2010.jpg
 ### Questions:
 Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?<br/>
 Smooth ice edge shape files to not show single pixels?<br/>
@@ -65,4 +87,3 @@ smooth http://stackoverflow.com/questions/1849928/how-to-intelligently-degrade-o
 
 -- thoughts on removing noise: Apply gdal sieve and then(!) burn in landmask since sieve changes coastline
 -- for maximum chart -- reraster polygon
-
