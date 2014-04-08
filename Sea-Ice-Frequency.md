@@ -63,7 +63,7 @@ THe figure above shows some singular pixels around the fast ice in the minimum m
 More difficult is the misclassification along the coast lines of Norway and Iceland and others. The suggested solution uses a mask, but examines if ice was extended periods within the mask to account for real ice, especially at the edge of the mask:
 
 Step 1: This masks indicates the problematic areas -- it is buffered along the "problem coasts":
-![](href="http://4.bp.blogspot.com/-mlQU0Y4awCk/U0PaHuUsjSI/AAAAAAAAPwI/2VeBmqyidwI/s1600/errormask.jpg)
+![](http://4.bp.blogspot.com/-mlQU0Y4awCk/U0PaHuUsjSI/AAAAAAAAPwI/2VeBmqyidwI/s1600/errormask.jpg)
 
 Step 2: Pixels within this mask, i.e. along the problematic coasts, are only removed when less ice cover is less than 10% of the total days (10 yer period = 300 total days, 20 year period = 900 total days).
 
