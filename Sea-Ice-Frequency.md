@@ -71,11 +71,6 @@ More difficult is the misclassification along the coast lines of Norway and Icel
 
 For March 1990-2010 the pink area is thus removed: ![](http://3.bp.blogspot.com/-N937dB-nqP0/U0PZCbsEUqI/AAAAAAAAPv8/XSUWsEvfnDs/s800/icemax1990-2010.jpg)
 
-
-
-
-
-http://1.bp.blogspot.com/-uW67Z0l0x3k/U0PZCe1kK3I/AAAAAAAAPv4/_6ctYInvqZI/s1600/icemax1980-2010.jpg
 ### Questions:
 Should min/max be calculated fro EPSG3575 from reprojected raster or from original one?<br/>
 Smooth ice edge shape files to not show single pixels?<br/>
