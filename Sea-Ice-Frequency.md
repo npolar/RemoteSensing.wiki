@@ -65,7 +65,7 @@ More difficult is the misclassification along the coast lines of Norway and Icel
 **Step 1:** This masks indicates the problematic areas -- it is buffered along the "problem coasts":
 ![](http://4.bp.blogspot.com/-mlQU0Y4awCk/U0PaHuUsjSI/AAAAAAAAPwI/2VeBmqyidwI/s800/errormask.jpg)
 
-**Step 2:** Pixels within this mask, i.e. along the problematic coasts, are only removed when less ice cover is less than 10% of the total days (10 yer period = 300 total days, 20 year period = 900 total days).
+**Step 2:** Pixels within this mask, i.e. along the problematic coasts, are only removed when less ice cover is less than 1.5% of the total days (10 yer period = 300 total days, 20 year period = 900 total days).
 
 **Step 3:** A sieve filter filtering within this mask singular pixels. For March 1980-2010 the yellow area is removed in this process: ![](http://1.bp.blogspot.com/-uW67Z0l0x3k/U0PZCe1kK3I/AAAAAAAAPv4/_6ctYInvqZI/s800/icemax1980-2010.jpg)
 
