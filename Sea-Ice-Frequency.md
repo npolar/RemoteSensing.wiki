@@ -17,7 +17,9 @@ Short description of the steps:
 3. Min/Max map:
    
    a) Create map showing total number of ice-days
+
    b) Maximum map: where ice-day = 0 (never ever ice) set 0, else set 1 (at least one day of ice)
+
    c) Minimum map: where ice-days = NumberOfDays (absolute every day ice) set 1, otherwise 0
 
 4. Clean up noise: Sieve Filter removing singular pixels (less then 2 neighbouring ones=
