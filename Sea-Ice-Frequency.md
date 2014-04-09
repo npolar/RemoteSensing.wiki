@@ -4,6 +4,8 @@ Short description of the steps:
 
 1. Import all NSIDC charts into GeoTIFF and map project
 
+   (At present daily images taken as is, no 5-day median yet)
+
 2. Ice Persistence Map:
 
    For every file in the requested time:
@@ -13,6 +15,20 @@ Short description of the steps:
        leave as is
 
 3. Min/Max map:
+   
+   a) Create map showing total number of ice-days
+   b) Maximum map: where ice-day = 0 (never ever ice) set 0, else set 1 (at least one day of ice)
+   c) Minimum map: where ice-days = NumberOfDays (absolute every day ice) set 1, otherwise 0
+
+4. Clean up noise: Sieve Filter removing singular pixels (less then 2 neighbouring ones=
+
+5. Correct errors at coast:
+
+   a) VARIANT ONE: In problematic areas only, if ice less than 1.5% of total days  (30 years = less than 13 days), remove these. (Extrem winters with long duration will be caught)
+ 
+   b) VARIANT TWO: Count as ice if 2 days before and after also ice present.
+
+
 
    
 ### Core of Program
