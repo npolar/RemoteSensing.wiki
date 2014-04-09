@@ -9,6 +9,8 @@ Short description of the steps:
 2. Ice Persistence Map:
 
    For every file in the requested time:
+
+   If ice is more than 15%:
        add (100 / NumberOfDays) in ice_persistency raster
    
    Otherwise:
