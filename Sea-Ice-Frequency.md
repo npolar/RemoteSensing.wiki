@@ -30,7 +30,7 @@ Short description of the steps:
 
    a) VARIANT ONE: In problematic areas only, if ice less than 1.5% of total days  (30 years = less than 13 days), remove these. (Extrem winters with long duration will be caught)
  
-   b) VARIANT TWO: Count as ice if 2 days before and after also ice present.
+   b) VARIANT TWO: Count as ice if 2 days before and after also ice present. (Not Programmed Yet).
 
 
 
