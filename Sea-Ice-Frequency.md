@@ -2,13 +2,20 @@
 
 Short description of the steps:
 
-1) Import all NSIDC charts into GeoTIFF and map project </br>
+1) Import all NSIDC charts into GeoTIFF and map project
+
 2) Ice Persistence Map:
+
    For every file in the requested time:
+
        add (100 / NumberOfDays) in ice_persistency raster
+
    otherwise
+
        leave as is
+
 3) Min/Max map:
+
    
 ### Core of Program
 Create filelist including all files for the given month between startyear and stopyear inclusive, then the the following functions follow (see [code](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
