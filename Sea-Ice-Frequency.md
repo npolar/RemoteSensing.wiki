@@ -8,7 +8,8 @@ Short description of the steps:
 
    For every file in the requested time:
        add (100 / NumberOfDays) in ice_persistency raster
-   otherwise
+   
+   Otherwise:
        leave as is
 
 3. Min/Max map:
