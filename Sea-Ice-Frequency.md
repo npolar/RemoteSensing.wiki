@@ -2,19 +2,15 @@
 
 Short description of the steps:
 
-1) Import all NSIDC charts into GeoTIFF and map project
+1. Import all NSIDC charts into GeoTIFF and map project
 
-2) Ice Persistence Map:
-
+2. Ice Persistence Map:
    For every file in the requested time:
-
        add (100 / NumberOfDays) in ice_persistency raster
-
    otherwise
-
        leave as is
 
-3) Min/Max map:
+3. Min/Max map:
 
    
 ### Core of Program
