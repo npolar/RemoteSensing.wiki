@@ -1,23 +1,27 @@
-###Suggestion for Image Delivery to Lance during cruise (19-28Feb 2014)
+###Suggestion for Image Delivery to Lance during cruise (23 August - 14 September 2014)
 
 **Price per MB = 100NOK via Iridium!**
 
 The following steps every morning except weekends:
 
-1. Run [ExtractBarents.py](https://github.com/npolar/RemoteSensing/blob/master/RoutineProcessing/ExtractBarents.py) on incoming scenes.
+1. Download new Radarsat images as described here [internal link]: http://wiki.npolar.no/wiki/index.php/Data_from_Radarsat-2_flerbruksavtale#Downloading_the_Data
+
+2. Run [ExtractBarents.py](https://github.com/npolar/RemoteSensing/blob/master/RoutineProcessing/ExtractBarents.py) on incoming scenes.
    This creates the following output:
-   * a calibrated (dB) map projected GeoTIFF (around 550MByte)
-   * a map projected JPEG (around 9MByte)
-   * a 40% reduced jpeg (around 2MByte)
-   * a 30% reduced jpeg (around 1MByte)
-   * a 10% reduced jpeg (<100kByte)
-   * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\02_February
-2. Send all  40%-reduced-JPEG falling in 82N, 18E (Lance location) and all remaining with 10%-quicklooks. This is all from **RADARSAT-2 N-ICE test cruise.kml**  (stored at \\\berner\satellittdata\DataOrders\LanceToktFeb2014 )
-3. Other requests send by mail to Max.
+   * a calibrated (dB) map projected GeoTIFF (around 1GByte)
+   * a map projected JPEG (around 18MByte)
+   * 50% / 40% / ... / 10% reduced jpeg and GeoTIFF with smaller file sizes
+   * examples for the recent days at \\\berner\satellittdata\Radarsat\Flerbruksavtale\ArcticOcean_Svalbard\2014\08_August
 
-Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
+3. Target Area for images is ????
 
-### Ordering high-res scene
-1. Gunnar will inform Max once position is clear (expected position three days ahead in case large drift)
-2. Earliest image can be ordered three days ahead plus some time for KSAT to receive order
-3. Max orders two **Fine Quad-Pol SLC between FQ11 (30 degree) and FQ21 (40 degree)** from the UiT quota at earliest possible date.
+4. Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
+   * Maximum File Size of all files of a day must not exceed ????MByte
+   * Send all images of Framstrait 10% reduced and target area ???% reduced
+
+5. Create a jpg-map with lat-long grid using the ISKART.mxd file located at \\berner\satellittdata\Radarsat\Flerbruksavtale\
+
+6. Transfer this map to Lance just as in point 4 
+
+7. Other requests send by mail to Max.
+
