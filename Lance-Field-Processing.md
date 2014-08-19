@@ -16,6 +16,8 @@ The following steps every morning except weekends:
 3. Target Area for images is ????
 
 4. Scene transfer to Lance: Move images to ADD_FOLDER_NAME from where they automatically are transferred.
+   * Use http://winscp.net/eng/download.php#download2 and your account
+   * Choose ???WHICHFOLDER???
    * Maximum File Size of all files of a day must not exceed ????MByte
    * Send all images of Framstrait 10% reduced and target area ???% reduced
 
