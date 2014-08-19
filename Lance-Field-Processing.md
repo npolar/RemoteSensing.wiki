@@ -4,7 +4,7 @@
 
 The following steps every morning except weekends:
 
-1. Download new Radarsat images as described here [[internal link]](http://wiki.npolar.no/wiki/index.php/Data_from_Radarsat-2_flerbruksavtale#Downloading_the_Data): 
+1. Download new Radarsat images as described here [internal link](http://wiki.npolar.no/wiki/index.php/Data_from_Radarsat-2_flerbruksavtale#Downloading_the_Data): 
 
 2. Run [ExtractBarents.py](https://github.com/npolar/RemoteSensing/blob/master/RoutineProcessing/ExtractBarents.py) on incoming scenes.
    This creates the following output:
