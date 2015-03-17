@@ -1,5 +1,8 @@
 ### Explanation of the script, which is found [here](https://github.com/npolar/RemoteSensing/blob/master/IcePersistency/IcePersistency.py)
 
+
+OUT OF DATE .... NOT UPDATED YET
+
 Short description of the steps:
 
 1. Import all NSIDC charts into GeoTIFF and map project
